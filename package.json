@@ -1,0 +1,27 @@
+{
+  "name": "tetris-effect",
+  "private": true,
+  "type": "module",
+  "version": "0.0.0",
+  "imports": {
+    "#domain/*": "./src/domain/*.ts"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "effect-tsgo tsc"
+  },
+  "dependencies": {
+    "effect": "4.2.1"
+  },
+  "devDependencies": {
+    "@effect/platform-node": "4.2.1",
+    "@effect/tsgo": "^0.79.0",
+    "@effect/ui-devtools": "4.2.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.0"
+  }
+}
